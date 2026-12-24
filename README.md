@@ -13,6 +13,7 @@ It runs in the browser on a phone, tablet or computer, and can be installed to t
 - **Finishes.** Normal, Foil and Etched come from the printing itself; a card printed in more than one finish offers each as its own choice.
 - **Double-faced cards.** The slot shows the front; the card popup has a flip button for the back.
 - **Planning.** Mark a card as "need" and it shows greyed out in its slot, so a binder can be laid out before it's complete. The shopping list collects every needed card with its price.
+- **Checklist.** Every card in the binder as a list, a compact number sheet or a wall of pictures. Sort it by set, name, price or binder order without moving anything in the binder, show only what you need, and pick what to include (picture, rarity, binder page, price, a blank for the price you paid). Tick a card to mark it owned, and print it to take to a card show or shop.
 - **Prices.** TCGplayer prices in US dollars by finish, with a link to buy. Where there's no US price, a Cardmarket euro price is converted and marked ≈. Prices update about once a day.
 - **Find, filter and rearrange.** Search a binder, filter what's shown, move cards around with the layout unlocked, and undo from the quick menu (right-click or long-press).
 - **Fit to screen.** Sizes the cards so a whole page fits the window, and the controls fill the space that's left.
