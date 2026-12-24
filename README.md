@@ -15,7 +15,8 @@ It runs in the browser on a phone, tablet or computer, and can be installed to t
 - **Planning.** Mark a card as "need" and it shows greyed out in its slot, so a binder can be laid out before it's complete. The shopping list collects every needed card with its price.
 - **Prices.** TCGplayer prices in US dollars by finish, with a link to buy. Where there's no US price, a Cardmarket euro price is converted and marked ≈. Prices update about once a day.
 - **Find, filter and rearrange.** Search a binder, filter what's shown, move cards around with the layout unlocked, and undo from the quick menu (right-click or long-press).
-- **Fit to screen.** Sizes the cards so a whole page fits the window.
+- **Fit to screen.** Sizes the cards so a whole page fits the window, and the controls fill the space that's left.
+- **Page map.** Every page in miniature, showing owned, needed and empty pockets. Press one to jump there.
 - **Share links.** Send a read-only link to a binder; the viewer doesn't need anything installed.
 
 ## Where your data lives

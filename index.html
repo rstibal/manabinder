@@ -37,92 +37,41 @@ html,body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text
 .btn-ghost{background:transparent;color:var(--muted);border:1px solid var(--border)}.btn-ghost:hover{background:var(--surf2);color:var(--text)}
 .btn-danger{background:#450a0a;color:#fca5a5;border:1px solid #7f1d1d}.btn-danger:hover{background:#7f1d1d}
 
-/* ── Header ──────────────────────────────────────────────── */
-.header{background:var(--surf);border-bottom:1px solid var(--border);padding:10px 18px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:50;flex-wrap:wrap}
-.logo{font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px;flex-shrink:0;white-space:nowrap}
-.binder-ctrl{display:flex;align-items:center;gap:8px;flex:1;min-width:0;flex-wrap:wrap}
-.binder-sel{background:var(--surf2);border:1px solid var(--border);border-radius:7px;color:var(--text);padding:6px 10px;font-size:.85rem;cursor:pointer;outline:none;max-width:220px}
+/* ── Page controls (the shell they sit in is at the end of this sheet) ── */
+.binder-sel{background:var(--surf2);border:1px solid var(--border);border-radius:7px;color:var(--text);font-size:.85rem;cursor:pointer;outline:none}
 .binder-sel:focus{border-color:var(--acc)}
-.chip{background:var(--surf2);border-radius:20px;padding:4px 10px;font-size:.75rem;color:var(--muted)}
-.chip b{color:var(--text)}
-
-/* ── Page ────────────────────────────────────────────────── */
-.viewport{display:flex;justify-content:center;padding:20px 16px 40px;overflow-x:clip}
-.empty-binder{text-align:center;color:var(--muted);padding:80px 20px;flex:1}
+.empty-binder{text-align:center;color:var(--muted);padding:40px 20px;margin:auto}
 .empty-binder h2{color:var(--text);margin:12px 0 6px}
-.binder-wrap{flex:1;max-width:920px}
 .nav-btn.add{border-style:dashed;color:var(--muted)}.nav-btn.add:hover{border-color:var(--acc);color:var(--text)}
-.pg-rm{background:transparent;border:none;color:var(--muted);font-size:.75rem;cursor:pointer;padding:4px 8px;margin-right:4px;text-decoration:underline}
+.pg-rm{background:transparent;border:none;color:var(--muted);font-size:.75rem;cursor:pointer;padding:4px 8px;text-decoration:underline}
 .pg-rm:hover{color:#fca5a5}
-.pg-bar{flex-wrap:wrap;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
 .pg-title{font-size:1.05rem;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pager{display:flex;align-items:center;gap:4px;flex-shrink:0}
 .pg-label{font-size:.8rem;color:var(--muted);min-width:84px;text-align:center}
 .nav-btn{background:transparent;border:1px solid var(--border);color:var(--text);border-radius:7px;width:34px;height:34px;font-size:1.2rem;line-height:1;cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center}
 .nav-btn:hover:not(:disabled){background:var(--surf2)}.nav-btn:disabled{opacity:.25;cursor:default}
-
-.lbl,.sect,.pbar{display:none}
-.sect-add{display:none}
 .pg-sub{font-size:.78rem;color:var(--muted);margin-top:2px}
-.pg-head{min-width:0}
-.pbar{height:5px;border-radius:3px;background:var(--surf2);overflow:hidden;flex-basis:100%}
-.pbar i{display:block;height:100%;width:0;background:#4ade80;border-radius:3px;transition:width .3s}
-.blist{display:none}
 .bitem{display:block;width:100%;text-align:left;background:transparent;border:1px solid transparent;color:var(--muted);border-radius:8px;padding:8px 10px;font-size:.85rem;cursor:pointer}
 .bitem:hover{background:rgba(255,255,255,.05);color:var(--text)}
 .bitem.on{background:var(--surf2);color:var(--text);border-color:var(--border);box-shadow:inset 3px 0 0 var(--acc)}
 .bitem .bt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .bitem .bt span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
 .bitem .bn{font-size:.72rem;color:var(--muted);flex-shrink:0}
-.bitem .pbar{display:block;height:3px;margin-top:6px}
-.bitem .pbar i{background:#64748b}.bitem.on .pbar i{background:#4ade80}
-@media (min-width:900px){
-  body{padding-left:230px}
-  .header{position:fixed;left:0;top:0;bottom:0;width:230px;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:18px;padding:18px 14px;border-bottom:none;border-right:1px solid var(--border);overflow-y:auto}
-  .binder-ctrl{flex:1;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:6px}
-  .binder-sel,.binder-ctrl .btn.b-new{display:none}
-  .blist{display:flex;flex-direction:column;gap:2px;max-height:42vh;overflow-y:auto}
-  .binder-ctrl .btn{display:flex;align-items:center;gap:10px;text-align:left;padding:9px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);color:var(--text)}
-  .binder-ctrl .btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28)}
-  .ico{width:18px;text-align:center;flex-shrink:0}
-  .sync-lbl{flex:1}
-  .sect{display:flex;justify-content:space-between;align-items:center;font-size:.66rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);padding:0 4px 0 10px;margin-top:2px}
-  .sect2{margin-top:16px}
-  .sect-add{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;border:1px solid var(--border);background:transparent;color:var(--muted);font-size:1rem;line-height:1;cursor:pointer}
-  .sect-add:hover{border-color:var(--acc);color:var(--text);background:rgba(139,92,246,.1)}
-  .binder-ctrl .b-add{background:var(--acc);border-color:var(--acc);color:#fff;justify-content:center}
-  .binder-ctrl .b-add:hover{background:#7c3aed;border-color:#7c3aed}
-  .binder-ctrl .sect:first-child{order:0}
-  .blist{order:1}.sect2{order:3}.b-add{order:4}.b-val{order:5}.b-shop{order:6}.b-set{order:7}
-  .b-install{order:8}
-  .ro-note{order:2}.b-share,.b-rearr,.b-fit{order:6}
-  #sync-btn{order:9;margin-top:auto}
-  .lbl{display:inline}
-  .sync-st{font-size:.7rem;opacity:.85;font-weight:500}
-  .viewport{padding:28px 32px 48px}
-}
-@media (max-width:640px){
-  .header{padding:10px 12px}
-  .binder-ctrl{order:3;flex-basis:100%}
-  .binder-sel{flex:1;max-width:none}
-  .viewport{padding:14px 10px 32px}
-  .nav-btn{width:40px;height:40px}
-  .cg{gap:8px}
-}
+.bitem .pbar{height:3px;margin-top:6px;border-radius:3px;background:var(--surf2);overflow:hidden}
+.bitem.on .pbar{background:rgba(255,255,255,.12)}
+.bitem .pbar i{display:block;height:100%;background:#64748b;border-radius:3px;transition:width .3s}.bitem.on .pbar i{background:#4ade80}
 
 /* ── Card Grid & Slots ───────────────────────────────────── */
 .cg{display:grid;gap:12px}
-.slot{aspect-ratio:2.5/3.5;border-radius:8px;position:relative;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.slot{aspect-ratio:2.5/3.5;border-radius:8px;position:relative;cursor:pointer}
 .slot-empty{background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:rgba(255,255,255,.2)}
 .slot-empty:hover{background:rgba(139,92,246,.08);border-color:rgba(139,92,246,.5);color:rgba(139,92,246,.7)}
 .slot-filled{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.5)}
-.slot-filled:hover{transform:translateY(-4px);box-shadow:0 8px 22px rgba(0,0,0,.45);z-index:2}
+.slot-filled:hover{outline:2px solid rgba(255,255,255,.55);outline-offset:1px}
 .slot-filled img{width:100%;height:100%;object-fit:cover;display:block}
 .slot-need img{filter:grayscale(1) brightness(.8);opacity:.5}
 .slot-need{box-shadow:0 0 0 1px rgba(255,255,255,.12) inset!important;background:rgba(255,255,255,.04)}
 .nbadge{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);z-index:2;font-size:.55rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:rgba(15,23,42,.85);color:#e2e8f0;white-space:nowrap}
-.chip-need b{color:#fbbf24}
-#sync-btn{padding:6px 10px}
 #sync-btn[data-state=idle]{color:#4ade80}
 #sync-btn[data-state=busy]{color:#fbbf24}
 #sync-btn[data-state=error]{color:#f87171;border-color:#7f1d1d}
@@ -134,14 +83,12 @@ html,body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text
 .sync-stat.err{color:#fca5a5}
 .bcard.need img{filter:grayscale(1) brightness(.8);opacity:.45}
 /* Shared (read-only) view: hide everything that edits */
-body.ro .b-add,body.ro .b-set,body.ro .b-new,body.ro .sect-add,body.ro #sync-btn,body.ro #install-btn,body.ro #binder-sel,body.ro #blist,body.ro .binder-ctrl .sect:first-child,body.ro #det-own,body.ro #det-rm,body.ro #rm-page,body.ro .b-share{display:none!important}
+body.ro .b-add,body.ro .b-set,body.ro .b-new,body.ro .b-share,body.ro .b-rearr,body.ro #sync-btn,body.ro #install-btn,body.ro #binder-sel,body.ro #blist,body.ro .s-bind h4,body.ro #det-own,body.ro #det-rm,body.ro #rm-page{display:none!important}
 body.ro .slot-empty{pointer-events:none}
-body.ro .b-rearr{display:none!important}
 @media (max-width:520px){.s-row{flex-wrap:wrap}.s-row .acw{flex:1 0 100%;min-width:0}}
 /* Rearranging (drag a card onto another slot); off until the lock is opened */
 .b-rearr.on{background:rgba(250,204,21,.14)!important;border-color:#facc15!important;color:#fde68a!important}
 body.rearr .slot-filled{cursor:grab;touch-action:none;box-shadow:0 0 0 1px rgba(250,204,21,.55),0 2px 8px rgba(0,0,0,.5)}
-body.rearr .slot-filled:hover{transform:none}
 body.drag-on,body.drag-on *{cursor:grabbing!important;user-select:none;-webkit-user-select:none}
 .slot.drag-src{opacity:.35}
 .slot.drop-t{outline:2px solid #facc15;outline-offset:2px}
@@ -157,57 +104,6 @@ body.drag-on,body.drag-on *{cursor:grabbing!important;user-select:none;-webkit-u
 .ro-note a{color:#93c5fd}
 body.ro .ro-note{display:block}
 .bcard.need{border-color:transparent}
-/* Compact navigation: below the sidebar width (900px), and in fit-to-screen mode at any size, the header
-   gives way to one icon rail with the ball at its head. It runs down the left side, or along the top on
-   narrow screens (nav-bar); nav-s packs the buttons tighter on short or very narrow screens. */
-.rail,.rmenu{display:none}
-body.nav-c{--rw:52px;padding:0 0 0 var(--rw)!important}
-body.nav-c.nav-bar{padding:var(--rw) 0 0!important}
-body.nav-c .header{display:none}
-body.nav-c .rail{display:flex;position:fixed;left:0;top:0;bottom:0;width:var(--rw);flex-direction:column;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;background:var(--surf);border-right:1px solid var(--border);z-index:50;overflow:auto}
-body.nav-bar .rail{right:0;bottom:auto;width:auto;height:var(--rw);flex-direction:row;padding:0 6px;border-right:none;border-bottom:1px solid var(--border)}
-.rgrp{display:flex;flex-direction:column;gap:4px;align-items:center}
-body.nav-bar .rgrp{flex-direction:row;gap:2px}
-.r-logo{flex-shrink:0;width:40px;height:40px;display:flex;align-items:center;justify-content:center}
-.rb{position:relative;flex-shrink:0;width:40px;height:40px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--text);font-size:1.05rem;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
-body.nav-bar .rb{width:34px}
-body.nav-s .rgrp{gap:2px}
-body.nav-s .rb,body.nav-s .r-logo{width:32px;height:32px}
-body.nav-s .rail{padding:4px;gap:4px}
-.rb:hover:not(:disabled){background:var(--surf2)}
-.rb:disabled{opacity:.25;cursor:default}
-.rb.on{background:var(--surf2);border-color:var(--border)}
-.rb.add{border:1px dashed var(--border);color:var(--muted)}
-.rb.dot::after{content:'';position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--acc)}
-.rb.drop-t{border-color:#facc15;background:rgba(250,204,21,.14)}
-.rb select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
-.rpg{font-size:.7rem;color:var(--muted);text-align:center;line-height:1.25;min-width:36px}
-.rpg i{display:block;font-style:normal}
-body.nav-bar .rpg{min-width:0;padding:0 2px}
-body.nav-bar .rpg i{display:inline}
-.r-fit,.r-unfit{display:none}
-body:not(.fit) .r-fit,body.fit .r-unfit{display:flex}
-body:not(.fit) .r-fitonly{display:none}
-body.fit.nav-bar .r-sec,body.fit.nav-s .r-sec{display:none}
-.rmenu .m-sec,.rmenu .m-ro{display:none}
-body.fit.nav-bar .rmenu .m-sec,body.fit.nav-s .rmenu .m-sec,body.ro .rmenu .m-ro{display:flex}
-body.nav-c .rmenu.on{display:flex;flex-direction:column;gap:2px;position:fixed;z-index:60;min-width:190px;padding:6px;background:var(--surf);border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
-.rmenu button,.rmenu a{display:flex;align-items:center;gap:10px;background:transparent;border:none;color:var(--text);font-size:.85rem;text-align:left;padding:9px 10px;border-radius:7px;cursor:pointer;text-decoration:none}
-.rmenu button:hover,.rmenu a:hover{background:var(--surf2)}
-.rmenu .m-st{margin-left:auto;font-size:.72rem;color:var(--muted)}
-.rmenu .ro-note{display:none}
-body.ro .rmenu .ro-note{display:block;padding:6px 10px 8px;max-width:230px}
-body.ro .r-add,body.ro .r-lock,body.ro .r-bind,body.ro .rmenu .m-edit{display:none!important}
-/* Fit to screen: the whole page sized to the window, the page bar and find bar folded into the rail */
-body.fit{padding:0!important;overflow:hidden;overscroll-behavior:none}
-body.fit .pg-bar,body.fit .fbar{display:none}
-body.fit .viewport{position:fixed;top:0;right:0;bottom:0;left:var(--rw);padding:6px;align-items:center}
-body.fit.nav-bar .viewport{left:0;top:var(--rw)}
-body.fit .binder-wrap{flex:none;max-width:none}
-body.fit .slot-filled:hover{transform:none}
-body.fit.fit-find .fbar{display:flex;position:fixed;top:8px;left:calc(var(--rw) + 8px);right:8px;z-index:60;margin:0;padding:8px;background:var(--surf);border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
-body.fit.nav-bar.fit-find .fbar{left:8px;top:calc(var(--rw) + 8px)}
-
 /* ── Finish looks: static, no motion ─────────────────────── */
 /* Foil: light diagonal stripes and a pale frame. Etched: a silver-and-gold double frame with a faint sheen. */
 .f-foil::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 12px,rgba(255,255,255,.14) 12px 22px),linear-gradient(135deg,rgba(96,165,250,.18),rgba(167,139,250,.16),rgba(52,211,153,.16));box-shadow:inset 0 0 0 3px rgba(196,181,253,.6);mix-blend-mode:screen;pointer-events:none;z-index:1}
@@ -309,7 +205,7 @@ img.land{object-fit:contain!important;background:#0b1220}
 .ctx button:hover,.ctx button:focus-visible{background:var(--surf2);outline:none}
 .ctx button.danger{color:#fca5a5}
 .ctx .ico{width:18px;text-align:center;flex-shrink:0}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:150;display:flex;align-items:center;gap:16px;background:var(--surf2);border:1px solid var(--border);border-radius:10px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.6);font-size:.85rem;max-width:calc(100vw - 24px)}
+.toast{position:fixed;left:50%;bottom:calc(20px + var(--zb,0px));width:max-content;transform:translateX(-50%);z-index:150;display:flex;align-items:center;gap:16px;background:var(--surf2);border:1px solid var(--border);border-radius:10px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.6);font-size:.85rem;max-width:calc(100vw - 24px)}
 .toast button{background:none;border:none;color:#93c5fd;font-weight:700;font-size:.85rem;cursor:pointer;padding:2px 4px}
 .m-shop{max-width:560px}
 .shop-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
@@ -377,7 +273,7 @@ img.land{object-fit:contain!important;background:#0b1220}
 .bcard.need::before{content:'NEED';position:absolute;top:4px;left:4px;z-index:2;font-size:.5rem;font-weight:800;line-height:1;padding:3px 4px;border-radius:4px;background:rgba(15,23,42,.85);color:#e2e8f0}
 .bcard-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:.55rem;color:rgba(255,255,255,.6);text-align:center;padding:4px;background:#475569}
 .bcard-nm{position:absolute;bottom:0;left:0;right:0;font-size:.42rem;background:rgba(0,0,0,.8);color:rgba(255,255,255,.92);padding:2px 3px;text-align:center;line-height:1.3;z-index:1}
-.bulk-filters.hidden,.bcg.hidden,.bulk-bar.hidden,.chip.hidden{display:none}
+.bulk-filters.hidden,.bcg.hidden,.bulk-bar.hidden{display:none}
 .bulk-filters{background:var(--surf2);border-radius:10px;padding:10px 12px;margin-bottom:10px;display:flex;flex-direction:column;gap:8px}
 .bulk-frow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .bulk-frow>label{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;width:58px;flex-shrink:0}
@@ -399,91 +295,180 @@ img.land{object-fit:contain!important;background:#0b1220}
 .bcard[data-fin]{border-color:rgba(139,92,246,.55)}
 .bcard[data-fin]::after{content:attr(data-fin);position:absolute;top:4px;right:4px;z-index:2;font-size:.5rem;font-weight:800;line-height:1;padding:3px 4px;border-radius:4px;background:#7c3aed;color:#fff;text-transform:uppercase}
 .rchip.rev.on{background:#7c3aed;border-color:#7c3aed}
+/* ══ Page shell: the cards keep the size they get, and the labelled controls fill whatever is left ══
+   layout() picks one of three arrangements and moves the control sections into its zones:
+   sh-two (panels both sides), sh-one (one column on the left), sh-bar (bar above, controls below). */
+html,body{height:100%}
+body{overflow:hidden;overscroll-behavior:none}
+#app{position:fixed;inset:0;display:grid;grid-template:auto minmax(0,1fr) auto / auto minmax(0,1fr) auto;grid-template-areas:"t t t" "l m r" "b b b"}
+#zT{grid-area:t}#zL{grid-area:l}#zM{grid-area:m}#zR{grid-area:r}#zB{grid-area:b}
+.zone{min-width:0;min-height:0;display:flex;flex-direction:column;gap:12px;padding:12px;overflow:hidden auto;background:var(--surf)}
+.zone:empty{display:none}
+#zL{border-right:1px solid var(--border);width:var(--lw)}
+#zR{border-left:1px solid var(--border);width:var(--rw)}
+#zM{min-width:0;min-height:0;display:flex;padding:8px;overflow:hidden auto}
+#zM .binder-wrap{flex:none;max-width:none;margin:auto}
+#zT{flex-direction:row;align-items:center;gap:8px;padding:5px 8px;border-bottom:1px solid var(--border)}
+#zB{gap:6px;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--border)}
+.sec{min-width:0;flex-shrink:0}
+.sec h4{font-size:.74rem;font-weight:600;color:var(--muted);margin:0 0 6px;display:flex;align-items:center;justify-content:space-between}
+.i{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+.s-brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1rem;white-space:nowrap}
+.s-brand svg{flex-shrink:0}
+.sh-one .s-brand{font-size:.82rem;gap:6px}
+.sh-bar .s-brand span{display:none}
+
+.s-bind select{width:100%;max-width:none;padding:8px 6px}
+.s-bind .blist{display:none;max-height:none}
+.sh-two .s-bind select,.sh-bar .s-bind h4{display:none}
+.sh-two .s-bind .blist{display:flex;flex-direction:column;gap:2px;max-height:34vh;overflow-y:auto}
+.sh-bar .s-bind{flex:1;min-width:0}
+
+/* actions: a labelled list in a panel, icon-over-label tiles where room is short */
+.acts{display:grid;gap:4px}
+.act{display:flex;align-items:center;gap:9px;min-width:0;min-height:36px;padding:6px 9px;border-radius:8px;border:1px solid transparent;background:rgba(255,255,255,.05);color:var(--text);font:600 .8rem system-ui,sans-serif;text-align:left;cursor:pointer}
+.act:hover{background:rgba(255,255,255,.11)}
+.act:focus-visible,.pgm:focus-visible{outline:2px solid #93c5fd;outline-offset:1px}
+.act span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.act .lbl{display:none}
+.act.b-add{background:var(--acc);color:#fff}.act.b-add:hover{background:#7c3aed}
+.act.b-fit.on{background:var(--surf2);border-color:var(--border)}
+.sh-two .act .lbl{display:inline}.sh-two .act .lb2{display:none}
+.sh-two .act .sync-st{margin-left:auto;font-weight:500;font-size:.74rem;opacity:.85}
+.sh-one .act{gap:7px;padding:5px 7px;font-size:.74rem}
+.sh-bar .acts{grid-template-columns:repeat(var(--tiles,5),minmax(0,1fr))}
+.sh-bar .act{flex-direction:column;justify-content:center;gap:2px;padding:4px 1px;min-height:44px;font-size:.66rem;font-weight:500;text-align:center}
+.sh-bar .act span{max-width:100%}
+.sh-one.sh-col2 .acts{grid-template-columns:1fr 1fr}
+.sh-short .act{min-height:30px;padding-block:3px}
+.sh-short .acts{grid-template-columns:1fr 1fr}
+.sh-short.sh-two .act .lbl{display:none}.sh-short.sh-two .act .lb2{display:inline}
+
+.s-pager .pager{display:flex;justify-content:space-between;gap:4px}
+.s-pager .nav-btn{width:40px;height:36px}
+.s-pager .pg-label{min-width:0;flex:1;color:var(--text);font-size:.85rem;font-weight:600}
+.pg-rm{display:block;margin:4px auto 0}
+.sh-two .pg-label .n{display:none}
+.sh-one .pg-label .w,.sh-bar .pg-label .w{display:none}
+.sh-one .s-pager .nav-btn{width:32px}
+
+.s-stat .pg-title{font-size:1.1rem}
+.s-stat .bar{height:6px;border-radius:3px;background:var(--surf2);overflow:hidden;margin-top:8px}
+.s-stat .bar i{display:block;height:100%;background:#4ade80}
+.sh-one .s-stat .pg-title,.sh-bar .s-stat .pg-title,.sh-bar .s-stat .bar{display:none}
+.sh-bar .s-stat{flex:0 1 auto;text-align:right}
+.sh-bar .pg-sub{margin:0;white-space:nowrap}
+.sh-one .pg-sub{font-size:.72rem;margin:0}
+.sh-one .pg-sub span,.sh-two .pg-sub span{white-space:nowrap}
+
+.s-find .fbar{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0}
+.s-find .fsearch{min-width:0;flex:none}
+.s-find .fsearch input{background:var(--bg);padding:8px 28px 8px 10px;font-size:.84rem}
+.s-find .fseg button{flex:1;padding:8px 2px;font-size:.78rem;white-space:nowrap}
+.sh-one .fseg button{font-size:.7rem;padding:7px 0}.sh-one .fseg i{display:none}
+.sh-bar .row{display:flex;gap:6px;align-items:center}
+.sh-bar .row .s-pager{flex:0 0 122px}.sh-bar .row .s-pager .nav-btn{width:36px}
+.sh-bar .row .s-find{flex:1}
+.sh-bar .s-find .fbar{flex-direction:row}.sh-bar .s-find .fsearch{flex:1}
+.sh-bar .fseg button{padding:8px 7px;font-size:.74rem}.sh-bar .fseg i{display:none}
+
+/* every page in miniature: one dot per pocket, press to jump */
+.s-map{flex:1 1 90px;min-height:0;display:flex;flex-direction:column}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--mw,40px),1fr));gap:6px;overflow-y:auto;align-content:start;min-height:0;flex:1;padding:2px}
+.pgm{border:1px solid var(--border);border-radius:5px;background:var(--bg);padding:4px 4px 1px;cursor:pointer;color:var(--muted);font:500 .68rem system-ui,sans-serif}
+.pgm{content-visibility:auto;contain-intrinsic-size:auto 40px auto 64px}
+.pgm:hover{border-color:#94a3b8}
+.pgm.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc);color:var(--text)}
+.pgm .g{display:grid;gap:1.5px;margin-bottom:1px}
+.pgm .g i{aspect-ratio:2.5/3.5;border-radius:1px;background:rgba(255,255,255,.08)}
+.pgm .g i.o{background:#cbd5e1}.pgm .g i.n{background:#b45309}
+.key{display:flex;gap:10px;font-size:.7rem;font-weight:500}
+.key i{display:inline-block;width:7px;height:10px;border-radius:1px;margin-right:4px;vertical-align:-1px}
+.sh-one .key{display:none}
+.sh-bar .s-map{display:none}
+.sh-bar.sh-tall .s-map{display:block;flex:none;order:-1}
+.sh-bar.sh-tall .s-map h4{display:none}
+.sh-bar.sh-tall .map{display:flex;overflow-x:auto}.sh-bar.sh-tall .pgm{flex:0 0 42px}
+.sh-short .s-map{flex-basis:80px}
+.sh-short.sh-two .s-bind .blist{display:none}.sh-short.sh-two .s-bind select{display:block}
+.sh-short .zone{gap:8px;padding:8px}
+.sh-low .zone{gap:8px;padding-block:8px}.sh-low .act{min-height:33px}
+.sh-slim .s-brand{font-size:.72rem;gap:5px}.sh-slim .s-brand svg{width:20px;height:20px}
+body:not(.fit) #zM{scrollbar-gutter:stable}
+
+/* wide screens: the right panel gains its own column for the chosen card */
+.sh-wide #zR{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,1fr);grid-template-rows:auto auto auto minmax(0,1fr);column-gap:20px}
+.sh-wide #zR>.sec{grid-column:1}
+.sh-wide .s-card{grid-column:2!important;grid-row:1/-1;border-left:1px solid var(--border);padding-left:20px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:.85rem}
+.s-card{display:none}
+/* the card window sits over that space instead of covering the binder */
+.sh-dock #m-det{left:auto;right:0;width:var(--dw);padding:0;background:var(--surf);backdrop-filter:none;border-left:1px solid var(--border);z-index:40}
+.sh-dock #m-det .modal{border:none;box-shadow:none;border-radius:0;padding:16px;max-width:460px}
+.sh-dock #m-det .detimgw{width:min(100%,320px,max(120px,calc((100dvh - 410px)*.714)))}
+.sh-dock #m-det .mfoot{flex-wrap:wrap}
+/* shared (read-only) view: no binder list, so the page details carry its name */
+body.ro .s-stat .pg-title{display:block}
+.sh-one.ro .s-stat .pg-title,.sh-bar.ro .s-stat .pg-title{font-size:.88rem}
+.sh-dock .detnav{flex-wrap:wrap}   /* room for the flip button */
 </style>
 </head>
 <body>
 
-<!-- ═══════════════════════ HEADER ══════════════════════════ -->
-<header class="header">
-  <div class="logo">
-    <svg width="26" height="26" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg"><circle cx="13" cy="13" r="12" fill="#2e1065"/><circle cx="13" cy="13" r="11.25" fill="none" stroke="#7c3aed" stroke-width="1.5"/><polygon points="9,6 17,6 15,10 11,10" fill="#ede9fe"/><polygon points="9,6 11,10 5,10" fill="#c4b5fd"/><polygon points="17,6 21,10 15,10" fill="#a78bfa"/><polygon points="5,10 11,10 13,20" fill="#8b5cf6"/><polygon points="11,10 15,10 13,20" fill="#a78bfa"/><polygon points="15,10 21,10 13,20" fill="#6d28d9"/></svg>
-    ManaBinder
-  </div>
-  <div class="binder-ctrl">
-    <div class="sect"><span>Binders</span><button class="sect-add" onclick="openNewBinder()" title="New binder" aria-label="New binder">+</button></div>
-    <select class="binder-sel" id="binder-sel" onchange="switchBinder(this.value)"></select>
-    <nav class="blist" id="blist"></nav>
-    <div class="ro-note">Shared binder, view only. It's a snapshot from when the link was made. <a href="./">Open my binders</a></div>
-    <div class="sect sect2"><span>This binder</span></div>
-    <button class="btn btn-ghost b-add" onclick="openBulk()">+ Add by Set</button>
-    <button class="btn btn-ghost b-val" onclick="openValue()" title="Add up the TCGplayer prices for this binder"><span class="ico">$</span><span class="lbl">Binder value</span></button>
-    <button class="btn btn-ghost b-shop" onclick="openShop()" title="Cards you still need, with prices and buy links"><span class="ico">🛒</span><span class="lbl">Shopping list</span></button>
-    <button class="btn btn-ghost b-rearr" id="rearr-btn" onclick="toggleRearr()" title="Layout is locked. Click to unlock and drag cards into new slots"><span class="ico" id="rearr-ico">🔒</span><span class="lbl" id="rearr-lbl">Layout locked</span></button>
-    <button class="btn btn-ghost b-fit" onclick="toggleFit()" title="Fit the whole page on the screen"><span class="ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span><span class="lbl">Fit to screen</span></button>
-    <button class="btn btn-ghost b-share" onclick="shareBinder()" title="Copy a link to a read-only copy of this binder"><span class="ico">🔗</span><span class="lbl">Share link</span></button>
-    <button class="btn btn-ghost b-set" onclick="openSettings()" title="Binder settings"><span class="ico">⚙️</span><span class="lbl">Binder settings</span></button>
-    <button class="btn btn-ghost b-install hidden" id="install-btn" onclick="installApp()" title="Add ManaBinder to your home screen or desktop"><span class="ico">⤓</span><span class="lbl">Install app</span></button>
-    <button class="btn btn-ghost" id="sync-btn" data-state="off" onclick="openSync()" title="Cloud sync (off)"><span class="ico">☁</span><span class="lbl sync-lbl">Cloud sync</span><span class="lbl sync-st" id="sync-st"></span></button>
-    <button class="btn btn-red b-new" onclick="openNewBinder()">+ New Binder</button>
-  </div>
-</header>
-
-<!-- Compact navigation rail (below 900px wide, and in fit-to-screen mode) -->
-<nav class="rail" id="rail">
-  <div class="rgrp">
-    <div class="r-logo" title="ManaBinder" role="img" aria-label="ManaBinder"><svg width="26" height="26" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg"><circle cx="13" cy="13" r="12" fill="#2e1065"/><circle cx="13" cy="13" r="11.25" fill="none" stroke="#7c3aed" stroke-width="1.5"/><polygon points="9,6 17,6 15,10 11,10" fill="#ede9fe"/><polygon points="9,6 11,10 5,10" fill="#c4b5fd"/><polygon points="17,6 21,10 15,10" fill="#a78bfa"/><polygon points="5,10 11,10 13,20" fill="#8b5cf6"/><polygon points="11,10 15,10 13,20" fill="#a78bfa"/><polygon points="15,10 21,10 13,20" fill="#6d28d9"/></svg></div>
-    <div class="rb r-bind" id="r-bind" title="Switch binder"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="2" width="11" height="12" rx="1.5"/><path d="M5.5 2v12M8 5.5h3.5M8 8h3.5"/></svg><select id="r-sel" onchange="switchBinder(this.value)" aria-label="Switch binder"></select></div>
-    <button class="rb r-fitonly" id="r-find" onclick="toggleFitFind()" title="Find a card or filter Owned / Need" aria-label="Find"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg></button>
-    <button class="rb r-add" onclick="openBulk()" title="Add by set" aria-label="Add by set">+</button>
-    <button class="rb r-sec" onclick="openValue()" title="Binder value" aria-label="Binder value">$</button>
-    <button class="rb r-sec" onclick="openShop()" title="Shopping list" aria-label="Shopping list">🛒</button>
-    <button class="rb r-lock" id="r-lock" onclick="toggleRearr()" title="Layout lock" aria-label="Layout lock">🔒</button>
-    <button class="rb r-more" id="r-more" onclick="toggleRMenu()" title="More" aria-label="More">⋯</button>
-  </div>
-  <div class="rgrp">
-    <button class="rb r-fitonly" id="r-prev" onclick="goPage(-1)" aria-label="Previous page">‹</button>
-    <span class="rpg r-fitonly" id="r-pg"></span>
-    <button class="rb r-fitonly" id="r-next" onclick="nextClick()" aria-label="Next page">›</button>
-    <button class="rb r-fit" onclick="toggleFit()" title="Fit the whole page on the screen" aria-label="Fit to screen"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button>
-    <button class="rb r-unfit" onclick="toggleFit()" title="Leave fit to screen" aria-label="Leave fit to screen"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 2v4H2M14 6h-4V2M10 14v-4h4M2 10h4v4"/></svg></button>
-  </div>
-</nav>
-<div class="rmenu" id="rmenu" role="menu">
-  <div class="ro-note">Shared binder, view only. It's a snapshot from when the link was made.</div>
-  <a class="m-ro" href="./"><span class="ico">📚</span>Open my binders</a>
-  <button class="m-sec" onclick="rmGo(openValue)"><span class="ico">$</span>Binder value</button>
-  <button class="m-sec" onclick="rmGo(openShop)"><span class="ico">🛒</span>Shopping list</button>
-  <button class="m-edit" onclick="rmGo(shareBinder)"><span class="ico">🔗</span>Share link</button>
-  <button class="m-edit" onclick="rmGo(openSettings)"><span class="ico">⚙️</span>Binder settings</button>
-  <button class="m-edit" onclick="rmGo(openSync)"><span class="ico">☁</span>Cloud sync<span class="m-st" id="r-sync-st"></span></button>
-  <button class="m-edit hidden" id="r-install" onclick="rmGo(installApp)"><span class="ico">⤓</span>Install app</button>
-  <button class="m-edit" onclick="rmGo(openNewBinder)"><span class="ico">+</span>New binder</button>
-</div>
-
-<!-- ═══════════════════════ VIEWPORT ════════════════════════ -->
-<div class="viewport" id="viewport">
+<!-- ═══════════════════════ PAGE SHELL ══════════════════════ -->
+<!-- layout() moves the sections in #parts into the zones, depending on the room beside or below the cards -->
+<div id="app">
+  <div class="zone" id="zT"></div>
+  <div class="zone" id="zL"></div>
+  <main id="zM">
   <div class="empty-binder" id="empty-msg">
     <svg width="56" height="56" viewBox="0 0 56 56" opacity=".3" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
       <rect x="6" y="6" width="19" height="20" rx="3"/><rect x="31" y="6" width="19" height="20" rx="3"/>
       <rect x="6" y="30" width="19" height="20" rx="3"/><rect x="31" y="30" width="19" height="20" rx="3"/>
     </svg>
     <h2>No binders yet</h2>
-    <p>Click <strong>+ New Binder</strong> to get started.</p>
+    <p>Press <strong>New binder</strong> to get started.</p>
   </div>
-
-  <section class="binder-wrap" id="binder-wrap" style="display:none">
-    <div class="pg-bar">
-      <div class="pg-head"><div class="pg-title" id="pg-bname"></div><div class="pg-sub" id="pg-stats"></div></div>
-      <div class="pager">
-        <button class="pg-rm hidden" id="rm-page" onclick="removePage()" title="Remove this empty page">Remove page</button>
-        <button class="nav-btn" id="prev-btn" onclick="goPage(-1)" disabled aria-label="Previous page">‹</button>
-        <span class="pg-label" id="pg-label">Page 1 of 1</span>
-        <button class="nav-btn" id="next-btn" onclick="nextClick()" disabled aria-label="Next page">›</button>
-      </div>
+  <section class="binder-wrap" id="binder-wrap" style="display:none"><div class="cg" id="cg"></div></section>
+  </main>
+  <div class="zone" id="zR"></div>
+  <div class="zone" id="zB"></div>
+</div>
+<div id="parts" hidden>
+  <div class="sec s-brand" title="ManaBinder"><svg width="26" height="26" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg"><circle cx="13" cy="13" r="12" fill="#2e1065"/><circle cx="13" cy="13" r="11.25" fill="none" stroke="#7c3aed" stroke-width="1.5"/><polygon points="9,6 17,6 15,10 11,10" fill="#ede9fe"/><polygon points="9,6 11,10 5,10" fill="#c4b5fd"/><polygon points="17,6 21,10 15,10" fill="#a78bfa"/><polygon points="5,10 11,10 13,20" fill="#8b5cf6"/><polygon points="11,10 15,10 13,20" fill="#a78bfa"/><polygon points="15,10 21,10 13,20" fill="#6d28d9"/></svg><span>ManaBinder</span></div>
+  <div class="sec s-bind">
+    <h4>Binders</h4>
+    <select class="binder-sel" id="binder-sel" onchange="switchBinder(this.value)" aria-label="Switch binder"></select>
+    <nav class="blist" id="blist"></nav>
+    <div class="ro-note" title="A snapshot from when the link was made">Shared binder, view only. <a href="./">Open my binders</a></div>
+  </div>
+  <div class="sec s-act"><div class="acts">
+    <button class="act b-add"  onclick="openBulk()" title="Add many cards from one set"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><rect x="2.5" y="5" width="8" height="10.5" rx="1.2"/><path d="M6 2.5h8a1.5 1.5 0 0 1 1.5 1.5v9"/></svg><span class="lbl">Add by set</span><span class="lb2">+ Set</span></button>
+    <button class="act b-new m-edit"  onclick="openAdd()" title="Find a card and add it to the next empty slot"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12"/></svg><span class="lbl">Add one card</span><span class="lb2">+ Card</span></button>
+    <button class="act b-val"  onclick="openValue()" title="Add up TCGplayer prices for this binder"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v14M12.5 5.2C12 4 10.700 3.600 9 3.600c-2 0-3.400.9-3.400 2.500 0 3.600 7 1.900 7 5.700 0 1.700-1.500 2.600-3.600 2.600-1.900 0-3.200-.6-3.700-2"/></svg><span class="lbl">Binder value</span><span class="lb2">Value</span></button>
+    <button class="act b-shop"  onclick="openShop()" title="Cards you still need, with prices and buy links"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M1.500 2.500h2.200l1.800 8.500h8l1.700-6H4.500"/><circle cx="6.500" cy="14.500" r="1"/><circle cx="12.500" cy="14.500" r="1"/></svg><span class="lbl">Shopping list</span><span class="lb2">Shop</span></button>
+    <button class="act b-rearr" id="rearr-btn" title="Layout is locked. Click to unlock and drag cards into new slots" onclick="toggleRearr()"><span id="rearr-ico" style="display:flex"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><rect x="3.500" y="8" width="11" height="7.500" rx="1.500"/><path d="M6 8V5.500a3 3 0 0 1 6 0V8"/></svg></span><span class="lbl" id="rearr-lbl">Layout locked</span><span class="lb2" id="rearr-lb2">Locked</span></button>
+    <button class="act b-fit" id="fit-btn" onclick="toggleFit()" title="Fit the whole page on the screen"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 6.500v-4h4M11.500 2.500h4v4M15.500 11.500v4h-4M6.500 15.500h-4v-4"/></svg><span class="lbl">Fit to screen</span><span class="lb2">Fit</span></button>
+    <button class="act b-share"  onclick="shareBinder()" title="Copy a link to a read-only copy of this binder"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M7.500 10.500a3 3 0 0 0 4.300 0l2.700-2.700a3 3 0 0 0-4.300-4.300l-.9.900M10.500 7.500a3 3 0 0 0-4.300 0l-2.700 2.700a3 3 0 0 0 4.300 4.300l.9-.9"/></svg><span class="lbl">Share link</span><span class="lb2">Share</span></button>
+    <button class="act b-set"  onclick="openSettings()" title="Binder name and grid size"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h8M14 5h2M2 13h2M8 13h8"/><circle cx="12" cy="5" r="2"/><circle cx="6" cy="13" r="2"/></svg><span class="lbl">Binder settings</span><span class="lb2">Setup</span></button>
+    <button class="act b-new"  onclick="openNewBinder()" title="Start a new binder"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><rect x="3" y="2.500" width="12" height="13" rx="1.500"/><path d="M6 2.500v13M10.500 6.500v5M8 9h5"/></svg><span class="lbl">New binder</span><span class="lb2">New</span></button>
+    <button class="act " id="sync-btn" data-state="off" onclick="openSync()" title="Cloud sync (off)"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 14.500a3.500 3.500 0 0 1-.3-7A4.500 4.500 0 0 1 13.300 8 3.300 3.300 0 0 1 13 14.500z"/></svg><span class="lbl">Cloud sync</span><span class="lb2">Sync</span><span class="lbl sync-st" id="sync-st"></span></button>
+    <button class="act hidden" id="install-btn" onclick="installApp()" title="Add ManaBinder to this device"><svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.500v8M5.500 7.500 9 11l3.500-3.500M3 15h12"/></svg><span class="lbl">Install app</span><span class="lb2">Install</span></button>
+  </div></div>
+  <div class="sec s-stat"><div class="pg-title" id="pg-bname"></div><div class="pg-sub" id="pg-stats"></div><div class="bar"><i id="pg-pct"></i></div></div>
+  <div class="row"></div>
+  <div class="sec s-pager">
+    <div class="pager">
+      <button class="nav-btn" id="prev-btn" onclick="goPage(-1)" disabled aria-label="Previous page">‹</button>
+      <span class="pg-label" id="pg-label"></span>
+      <button class="nav-btn" id="next-btn" onclick="nextClick()" disabled aria-label="Next page">›</button>
     </div>
+    <button class="pg-rm hidden" id="rm-page" onclick="removePage()" title="Remove this empty page">Remove page</button>
+  </div>
+  <div class="sec s-find">
     <div class="fbar">
       <div class="fsearch">
-        <input id="f-q" type="text" name="find-card" placeholder="Find a card: name, type, number, set, rarity…" oninput="onFind()" onkeydown="if(event.key==='Escape'){clearFind();this.blur()}" autocomplete="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true">
+        <input id="f-q" type="text" name="find-card" placeholder="Find a card" title="Name, type, number, set, rarity or finish" aria-label="Find a card" oninput="onFind()" onkeydown="if(event.key==='Escape'){clearFind();this.blur()}" autocomplete="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true">
         <button class="fclear hidden" id="f-clear" onclick="clearFind()" aria-label="Clear search">×</button>
       </div>
       <div class="fseg" id="f-seg">
@@ -492,9 +477,14 @@ img.land{object-fit:contain!important;background:#0b1220}
         <button data-f="need" onclick="setFF('need')">Need <i id="fc-need"></i></button>
       </div>
     </div>
-    <div class="cg" id="cg"></div>
-  </section>
+  </div>
+  <div class="sec s-map">
+    <h4><span>Pages</span><span class="key"><span><i style="background:#cbd5e1"></i>Owned</span><span><i style="background:#b45309"></i>Need</span></span></h4>
+    <div class="map" id="map"></div>
+  </div>
+  <div class="sec s-card">Press a card to see it here with its price.</div>
 </div>
+
 
 
 <!-- ═══════════════════════ ADD CARD MODAL ══════════════════ -->
@@ -1074,7 +1064,20 @@ async function loadSets() {
 }
 
 /* ── Render: full app ─────────────────────────────────────── */
-function renderAll() { renderSel(); renderBinder(); renderStats(); }
+function renderAll() { renderSel(); renderBinder(); renderStats(); checkDetail(); }
+/* The card window can sit beside a binder that is still in use: close it when its slot no longer holds the
+   card it shows (its buttons act on the slot), and keep its owned state right. */
+function checkDetail() {
+  if (document.getElementById('m-det').classList.contains('hidden')) return;
+  const c = ab()?.slots[detIdx];
+  if (!c || c !== detCard) { closeM('m-det'); return; }
+  detOwned(c);
+}
+function detOwned(c) {
+  const need = c.owned === false, fin = c.finish && c.finish !== 'nonfoil' ? c.finish : '';
+  document.getElementById('det-wrap').className = 'detimgw' + (need ? ' need' : fin ? ` f-${fin}` : '');
+  document.getElementById('det-own').textContent = need ? '✓ Mark as Owned' : 'Mark as Needed';
+}
 
 function renderSel() {
   const sel = document.getElementById('binder-sel');
@@ -1083,7 +1086,6 @@ function renderSel() {
         `<option value="${b.id}"${b.id===st.activeId?' selected':''}>${esc(b.name)} (${b.rows}×${b.cols})</option>`
       ).join('')
     : '<option value="">— no binders —</option>';
-  document.getElementById('r-sel').innerHTML = sel.innerHTML;
   document.getElementById('blist').innerHTML = st.binders.map(b =>
     {
       const f = b.slots.filter(Boolean).length, n = b.slots.filter(c => c && c.owned === false).length;
@@ -1097,10 +1099,9 @@ function renderStats() {
   const filled = b ? b.slots.filter(Boolean).length : 0;
   const need   = b ? b.slots.filter(c => c && c.owned === false).length : 0;
   const slots  = b ? totalPg(b) * spp(b) : 0;
-  const bits = [`${filled - need} owned`];
-  if (need) bits.push(`${need} to get`);
-  bits.push(`${filled} of ${slots} slots filled`);
-  document.getElementById('pg-stats').textContent = b ? bits.join(' · ') : '';
+  const ps = document.getElementById('pg-stats');
+  ps.textContent = b ? `${filled - need} owned${need ? ` · ${need} to get` : ''}` : '';
+  ps.title = b ? `${filled} of ${slots} slots filled` : '';
   document.getElementById('fc-owned').textContent = b ? filled - need : '';
   document.getElementById('fc-need').textContent  = b ? need : '';
 }
@@ -1114,8 +1115,9 @@ function renderBinder() {
 
   if (!b) {
     wrap.style.display = 'none'; emp.style.display = '';
+    document.getElementById('pg-bname').textContent = document.getElementById('pg-label').textContent = '';
     prev.disabled = next.disabled = true;
-    syncRail(); layout();
+    renderMap(); layout(); markPage();
     return;
   }
   wrap.style.display = 'block'; emp.style.display = 'none';
@@ -1139,9 +1141,9 @@ function renderBinder() {
   next.classList.toggle('add', atEnd);
   document.getElementById('rm-page').classList.toggle('hidden', !(atEnd && tp > autoPg(b)));
   const list = viewList(b);
-  document.getElementById('pg-label').textContent = filtering()
-    ? `${list.length} match${list.length === 1 ? '' : 'es'} · ${pg+1}/${tp}`
-    : `Page ${pg+1} of ${tp}`;
+  document.getElementById('pg-label').innerHTML = filtering()
+    ? `${list.length} <span class="w">match${list.length === 1 ? '' : 'es'}</span><span class="n">found</span> · ${pg+1}/${tp}`
+    : `<span class="w">Page</span> ${pg+1} <span class="w">of</span><span class="n">/</span> ${tp}`;
   document.getElementById('pg-bname').textContent = b.name;
 
   // Card grid
@@ -1152,7 +1154,7 @@ function renderBinder() {
     cg.innerHTML = list.length
       ? list.slice(start, start + per).map(idx => renderFilled(b.slots[idx], idx, `p${Math.floor(idx / per) + 1} · ${idx % per + 1}`)).join('')
       : `<div class="nomatch">No cards match${fq.trim() ? ` “${esc(fq.trim())}”` : ''}${ff !== 'all' ? ` in ${ff === 'need' ? 'Need' : 'Owned'}` : ''}.</div>`;
-    syncRail(); layout();
+    renderMap(); layout(); markPage();
     return;
   }
   cg.innerHTML = Array.from({length: per}, (_, i) => {
@@ -1160,7 +1162,7 @@ function renderBinder() {
     const card = b.slots[idx] || null;
     return card ? renderFilled(card, idx) : RO ? '<div class="slot slot-empty"></div>' : `<div class="slot slot-empty" data-idx="${idx}" onclick="openAdd(${idx})">+</div>`;
   }).join('');
-  syncRail(); layout();
+  renderMap(); layout(); markPage();
 }
 
 function renderFilled(c, idx, pos) {
@@ -1174,73 +1176,109 @@ function renderFilled(c, idx, pos) {
   return `<div class="slot slot-filled${fin ? ` f-${esc(fin)}` : ''}${need ? ' slot-need' : ''}" data-idx="${idx}" onclick="openDetail(${idx})">${imgHtml}${badge}${pos ? `<span class="pos">${pos}</span>` : ''}</div>`;
 }
 
-/* ── Fit to screen ────────────────────────────────────────── */
-/* The whole page sized to the window, cards keeping their shape, with the icon rail on the left, or along
-   the top when that leaves bigger cards (e.g. a 6×6 binder on a narrow phone). */
+/* ── Layout and fit to screen ─────────────────────────────── */
+/* Fit: the whole page sized to the window, cards keeping their shape. The controls take what is left. */
 const SK_FIT = 'mnFit1';   // per device, not synced: the Fold wants it, a desktop may not
 let fit = false;
 try { fit = localStorage.getItem(SK_FIT) === '1'; } catch {}
-/* Picks the navigation for the window (re-run on resize, rotation, folding and browser zoom):
-   the labelled sidebar from 900px wide; below that, or in fit mode, the icon rail (nav-c), down the
-   left side or across the top (nav-bar) on narrow screens, packed tighter (nav-s) when short of room. */
+/* Picks the arrangement for the window (re-run on resize, rotation, folding and browser zoom) from the room
+   the cards leave: "two" panels either side, "one" column on the left, or "bar" (a strip above, the controls
+   below). Every option is on screen in all three. Body classes: sh-two/-one/-bar, sh-wide (right panel has a
+   card column), sh-dock (card window sits beside the binder), sh-short/-low (little height), sh-slim/-col2
+   (narrow or roomy left column), sh-tall (room for the page map below the cards). */
+let shape = '';
+const ZONES = {
+  two: { zL: ['brand', 'bind', 'act'], zR: ['stat', 'pager', 'find', 'map', 'card'] },
+  one: { zL: ['brand', 'bind', 'stat', 'pager', 'find', 'act', 'map'] },
+  bar: { zT: ['brand', 'bind', 'stat'], row: ['pager', 'find'], zB: ['map', 'row', 'act'] },
+};
+const secEl = Object.fromEntries(['brand', 'bind', 'act', 'stat', 'pager', 'find', 'map', 'card'].map(n => [n, document.querySelector('.s-' + n)]));
+secEl.row = document.querySelector('#parts .row');
 function layout() {
-  const cg = document.getElementById('cg'), b = ab(), cl = document.body.classList;
-  const R = 52, P = 6, W = innerWidth, H = innerHeight;
+  const app = document.getElementById('app'), cg = document.getElementById('cg'), b = ab(), cl = document.body.classList;
+  const W = innerWidth, H = innerHeight, P = 16, cols = b ? b.cols : 3, rows = b ? b.rows : 3;
+  if (shape && document.activeElement?.id === 'f-q' && W === layout.w && b?.id === layout.b && matchMedia('(pointer:coarse)').matches) return;   // the phone keyboard opened: leave the page alone
+  layout.w = W; layout.b = b?.id;
+  const g = Math.min(W, H) >= 600 ? 8 : 4;
+  const size = (w, h) => Math.min((w - P - (cols - 1) * g) / cols, (h - P - (rows - 1) * g) / rows * 2.5 / 3.5);
+  const wide = cw => cw * cols + g * (cols - 1) + P;
+  const TOP = 47, LOW = 101, ONE = 118;
+  let sh, L = 0, R = 0;
+  const slack = W - wide(size(1e5, H));   // what is left beside the page at its full height
+  const bar = size(W, H - TOP - LOW) > size(W - ONE, H);
+  if (bar && W < 700) sh = 'bar';
+  else if (fit ? slack >= 370 : W >= 860) {
+    sh = 'two';
+    if (fit) { L = Math.round(Math.max(165, Math.min(250, slack * .4))); R = Math.round(Math.min(slack - L, W >= 1500 ? 780 : 440)); }
+    else { L = W >= 1280 ? 240 : H < 520 ? 220 : 170; R = W >= 1700 ? 660 : W >= 1280 ? 330 : 225; }
+  } else { sh = 'one'; L = Math.round(Math.max(ONE, Math.min(230, fit ? slack : H < 760 ? 200 : W * .19))); }
+  if (sh !== shape) {
+    shape = sh;
+    for (const [z, list] of Object.entries(ZONES[sh])) for (const n of list) (z === 'row' ? secEl.row : document.getElementById(z)).append(secEl[n]);
+    if (sh !== 'bar') document.getElementById('parts').append(secEl.row);
+    if (sh !== 'two') document.getElementById('parts').append(secEl.card);
+  }
+  const spare = sh === 'bar' ? H - TOP - LOW - (Math.min(wide(size(W, 1e5)), W) - P - (cols - 1) * g) / cols * 1.4 * rows - (rows - 1) * g - P : 0;
+  ['two', 'one', 'bar'].forEach(x => cl.toggle('sh-' + x, x === sh));
+  cl.toggle('sh-wide', R >= 620);
+  cl.toggle('sh-dock', sh === 'two' && H >= 480);
+  cl.toggle('sh-short', sh !== 'bar' && H < 520);
+  cl.toggle('sh-low', sh !== 'bar' && H >= 520 && H < (sh === 'one' ? 740 : 660));
+  cl.toggle('sh-slim', sh === 'one' && L < 140);
+  cl.toggle('sh-col2', sh === 'one' && L >= 185);
+  cl.toggle('sh-tall', sh === 'bar' && spare > 118);
   cl.toggle('fit', fit);
-  let bar = W < 560;
-  if (fit && b) {
-    const g = Math.min(W, H) >= 600 ? 6 : 3;
-    const size = (w, h) => Math.min((w - (b.cols - 1) * g) / b.cols, (h - (b.rows - 1) * g) / b.rows * 2.5 / 3.5);
-    const side = size(W - R - 2 * P, H - 2 * P), top = size(W - 2 * P, H - R - 2 * P);
-    bar = top > side;
-    const cw = Math.floor(Math.max(side, top));
-    cg.style.gap = g + 'px';
-    cg.style.width = cw * b.cols + g * (b.cols - 1) + 'px';
-  } else cg.style.width = cg.style.gap = '';
-  const compact = fit || W < 900;
-  cl.toggle('nav-c', compact);
-  cl.toggle('nav-bar', compact && bar);
-  cl.toggle('nav-s', compact && (bar ? W < 420 : H < 560));
+  const rs = document.documentElement.style;
+  rs.setProperty('--lw', L + 'px'); rs.setProperty('--rw', R + 'px'); rs.setProperty('--dw', (R >= 620 ? R / 2 : R) + 'px');
+  const n = [...document.querySelectorAll('.act')].filter(x => getComputedStyle(x).display !== 'none').length;
+  rs.setProperty('--tiles', n > 5 && (spare > 50 || W < 400) ? Math.ceil(n / 2) : n);
+  rs.setProperty('--mw', cols > 4 ? '52px' : '40px');
+  document.getElementById('fit-btn').classList.toggle('on', fit);
+  const zm = document.getElementById('zM'), mw = zm.clientWidth, mh = zm.clientHeight;
+  const cw = Math.floor(fit ? size(mw, mh) : Math.min(size(mw, 1e5), 300));
+  cg.style.gap = g + 'px';
+  cg.style.width = cw * cols + g * (cols - 1) + 'px';
+  rs.setProperty('--zb', sh === 'bar' ? document.getElementById('zB').offsetHeight + 'px' : '0px');   // the toast sits above the buttons
+}
+/* The page map: one small button per page, a dot per pocket. Rebuilt only when the cards change; a page
+   turn just moves the highlight. */
+let mapSig = null;
+function renderMap() {
+  const b = ab(), el = document.getElementById('map');
+  const n = b ? spp(b) : 0, t = b ? totalPg(b) : 0;
+  const code = b ? b.slots.map(c => !c ? '-' : c.owned === false ? 'n' : 'o').join('') : '';
+  const sig = b ? `${b.id}|${b.cols}|${n}|${t}|${code}` : '';
+  if (sig !== mapSig) {
+    mapSig = sig;
+    el.innerHTML = Array.from({ length: t }, (_, p) =>
+      `<button class="pgm" onclick="jumpPage(${p})" aria-label="Page ${p + 1}"><span class="g" style="grid-template-columns:repeat(${b.cols},1fr)">${
+        Array.from({ length: n }, (_, i) => { const x = code[p * n + i]; return x === 'n' || x === 'o' ? `<i class="${x}"></i>` : '<i></i>'; }).join('')}</span>${p + 1}</button>`).join('');
+    const o = code.split('o').length - 1, f = o + code.split('n').length - 1;
+    document.getElementById('pg-pct').style.width = f ? o / f * 100 + '%' : 0;
+  }
+}
+function markPage() {   // after layout(): it may scroll the map, so the map needs its final size
+  const b = ab(), el = document.getElementById('map');
+  el.querySelector('.on')?.classList.remove('on');
+  const on = b && !filtering() ? el.children[pg] : null;
+  if (!on) return;
+  on.classList.add('on');
+  const r = on.getBoundingClientRect(), v = el.getBoundingClientRect();
+  if (r.top < v.top || r.bottom > v.bottom) el.scrollTop += r.top - v.top - (v.height - r.height) / 2;
+  if (r.left < v.left || r.right > v.right) el.scrollLeft += r.left - v.left - (v.width - r.width) / 2;
+}
+function jumpPage(p) {
+  if (filtering()) clearFind();
+  const d = p - pg; if (!d) return;
+  pg = p; turnPage(Math.sign(d));
 }
 function toggleFit() {
   fit = !fit;
   try { localStorage.setItem(SK_FIT, fit ? '1' : '0'); } catch {}
-  document.body.classList.remove('fit-find'); closeRMenu();
   layout();
-  if (!fit) scrollTo(0, 0);
+  document.getElementById('zM').scrollTop = 0;
 }
-/* copy the pager state onto the rail */
-function syncRail() {
-  const prev = document.getElementById('prev-btn'), next = document.getElementById('next-btn');
-  const rp = document.getElementById('r-prev'), rn = document.getElementById('r-next');
-  rp.disabled = prev.disabled; rn.disabled = next.disabled;
-  rn.textContent = next.textContent; rn.title = next.title; rn.setAttribute('aria-label', next.title);
-  rn.classList.toggle('add', next.classList.contains('add'));
-  const b = ab();
-  document.getElementById('r-pg').innerHTML = b ? `${pg + 1}<i>/${pagesNow(b)}</i>` : '';
-  document.getElementById('r-find').classList.toggle('dot', filtering());
-  document.getElementById('r-bind').title = b ? `Switch binder (now: ${b.name})` : 'Switch binder';
-}
-function toggleFitFind() {
-  closeRMenu();
-  if (document.body.classList.toggle('fit-find')) document.getElementById('f-q').focus();
-}
-function toggleRMenu() {
-  const m = document.getElementById('rmenu');
-  if (m.classList.contains('on')) { closeRMenu(); return; }
-  document.body.classList.remove('fit-find');
-  const r = document.getElementById('r-more').getBoundingClientRect();
-  m.classList.add('on');
-  if (document.body.classList.contains('nav-bar')) { m.style.left = Math.max(8, Math.min(r.left, innerWidth - m.offsetWidth - 8)) + 'px'; m.style.top = r.bottom + 6 + 'px'; }
-  else { m.style.left = r.right + 6 + 'px'; m.style.top = Math.max(8, Math.min(r.top, innerHeight - m.offsetHeight - 8)) + 'px'; }
-}
-function closeRMenu() { document.getElementById('rmenu').classList.remove('on'); }
-function rmGo(fn) { closeRMenu(); fn(); }
 addEventListener('resize', layout);
-document.addEventListener('pointerdown', e => {   // a press elsewhere closes the find panel and the ⋯ menu
-  if (!e.target.closest('#rmenu,#r-more')) closeRMenu();
-  if (!e.target.closest('.fbar,#r-find')) document.body.classList.remove('fit-find');
-});
 
 /* ── Navigation ───────────────────────────────────────────── */
 function goPage(d) {
@@ -1279,7 +1317,7 @@ let nameMatches = [], acT = null, acSeq = 0, selFin = '', resBrowse = false;
 
 function openAdd(idx) {
   if (Date.now() < noOpenUntil) return;   // the tap that ended a long-press on an empty slot
-  const b = ab(); if (!b) return;
+  const b = ab(); if (!b) { needBinder(); return; }
   addSlot = (idx !== undefined) ? idx : null;
   selCard = null; results = []; ++searchSeq; ++acSeq;
   document.getElementById('name-in').value = '';
@@ -1483,7 +1521,7 @@ function doAdd() {
 }
 
 /* ── Detail modal ─────────────────────────────────────────── */
-let detIdx = -1;
+let detIdx = -1, detCard = null;
 function detStep(d) {
   const b = ab(); if (!b) return;
   const list = viewList(b);
@@ -1565,7 +1603,7 @@ function openDetail(idx, keepFace) {
   if (Date.now() < noOpenUntil) return;
   if (!c) { if (!RO) openAdd(idx); return; }
   if (!keepFace || detIdx !== idx) detBack = false;
-  detIdx = idx;
+  detIdx = idx; detCard = c;
   const list = viewList(b);
   const at = list.indexOf(idx);
   document.getElementById('det-pos').textContent = at < 0 ? 'Not in this filter' : `${at + 1} of ${list.length}`;
@@ -1574,8 +1612,8 @@ function openDetail(idx, keepFace) {
   const dp = Math.floor((filtering() ? at : idx) / spp(b));
   if (at >= 0 && dp !== pg) { pg = dp; renderBinder(); }   // keep the page behind the popup in step
   setDetImg(c);
-  const need = c.owned === false, fin = c.finish && c.finish !== 'nonfoil' ? c.finish : '';
-  document.getElementById('det-wrap').className = 'detimgw' + (need ? ' need' : fin ? ` f-${fin}` : '');
+  const fin = c.finish && c.finish !== 'nonfoil' ? c.finish : '';
+  detOwned(c);
   document.getElementById('det-name').textContent = c.name;
   const dt = document.getElementById('det-type');
   dt.textContent = c.typeLine || ''; dt.classList.toggle('hidden', !c.typeLine);
@@ -1584,7 +1622,6 @@ function openDetail(idx, keepFace) {
   document.getElementById('det-var').textContent = fin ? `✦ ${FL[fin] || fin}` : '';
   showPrice(c, idx);
   const own = document.getElementById('det-own');
-  own.textContent = c.owned === false ? '✓ Mark as Owned' : 'Mark as Needed';
   own.onclick = () => {
     c.owned = c.owned === false ? true : false;
     save(); renderAll(); openDetail(idx, true);   // stay in the popup, on the same face
@@ -1642,10 +1679,9 @@ let rearr = false;
 function syncRearr() {
   document.body.classList.toggle('rearr', rearr);
   document.getElementById('rearr-btn').classList.toggle('on', rearr);
-  document.getElementById('rearr-ico').textContent = rearr ? '🔓' : '🔒';
+  document.getElementById('rearr-ico').innerHTML = rearr ? '<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><rect x="3.500" y="8" width="11" height="7.500" rx="1.500"/><path d="M6 8V5.500a3 3 0 0 1 5.800-1"/></svg>' : '<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><rect x="3.500" y="8" width="11" height="7.500" rx="1.500"/><path d="M6 8V5.500a3 3 0 0 1 6 0V8"/></svg>';
   document.getElementById('rearr-lbl').textContent = rearr ? 'Rearranging' : 'Layout locked';
-  document.getElementById('r-lock').textContent = rearr ? '🔓' : '🔒';
-  document.getElementById('r-lock').classList.toggle('on', rearr);
+  document.getElementById('rearr-lb2').textContent = rearr ? 'Moving' : 'Locked';
   document.getElementById('rearr-btn').title = rearr ? 'Click to lock the layout again' : 'Layout is locked. Click to unlock and drag cards into new slots';
 }
 function toggleRearr() {
@@ -1812,6 +1848,7 @@ function moveCard(from, to) {
       if (Math.hypot(e.clientX - d.x0, e.clientY - d.y0) < 7) return;
       const c = ab()?.slots[d.idx]; if (!c) { end(); return; }
       d.on = true; dragOn = true;
+      closeM('m-det');   // beside the binder it can cover the page arrows
       d.ghost = document.createElement('div');
       d.ghost.className = 'drag-ghost';
       d.ghost.innerHTML = `<img src="${esc(cardImg(c, 'small'))}" alt="">`;
@@ -1821,7 +1858,7 @@ function moveCard(from, to) {
     }
     d.ghost.style.left = e.clientX + 'px'; d.ghost.style.top = e.clientY + 'px';
     const hit = under(e.clientX, e.clientY);
-    const arrow = hit?.closest('#prev-btn,#next-btn,#r-prev,#r-next');
+    const arrow = hit?.closest('#prev-btn,#next-btn');
     const slot = hit?.closest('#cg .slot');
     d.ins = arrow ? -1 : insAt(slot, e.clientX);
     if (d.ins >= 0) { mark(null); showBar(slot, d.ins > +slot.dataset.idx); }
@@ -2150,17 +2187,17 @@ async function doDelBinder() {
 }
 
 /* ── Bulk add ─────────────────────────────────────────────── */
+async function needBinder() {
+  const go = await askConfirm({
+    title: 'Create a binder first',
+    body: 'Cards are added to a binder, and there are none yet.',
+    confirmLabel: 'Create a binder',
+  });
+  if (go) openNewBinder();
+}
 async function openBulk() {
   const b = ab();
-  if (!b) {
-    const go = await askConfirm({
-      title: 'Create a binder first',
-      body: 'Cards are added to a binder, and there are none yet.',
-      confirmLabel: 'Create a binder',
-    });
-    if (go) openNewBinder();
-    return;
-  }
+  if (!b) { needBinder(); return; }
   bulkCards = []; bulkNeed.clear(); bulkVisible = []; bulkRarOn.clear(); bulkRevOn.clear();
   bulkSetMatches = [];
   document.getElementById('bulk-set-in').value = '';
@@ -2398,7 +2435,7 @@ const isStandalone = () => matchMedia('(display-mode: standalone)').matches || n
 const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 function showInstall() {
   document.getElementById('install-btn').classList.toggle('hidden', isStandalone() || !(installEv || isIOS));
-  document.getElementById('r-install').classList.toggle('hidden', isStandalone() || !(installEv || isIOS));
+  layout();
 }
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEv = e; showInstall(); });
 addEventListener('appinstalled', () => { installEv = null; showInstall(); });
@@ -2495,7 +2532,7 @@ async function initShared() {
 /* ── Cloud sync (private GitHub gist) ─────────────────────── */
 /* Whole-state sync: st.modified is stamped on every save. `sync.base` is the st.modified value at the
    last successful sync, so we can tell which side changed since. If both did, the user picks a side. */
-const APP_VERSION = '2026.11.14.2';   // bump on every pushed change, so each device can show which copy it is running
+const APP_VERSION = '2026.12.23.1';   // bump on every pushed change, so each device can show which copy it is running
 const SK_SYNC   = 'mnSync1';
 const GIST_DESC = 'manabinder data (do not edit)';
 const GIST_FILE = 'manabinder.json';
@@ -2511,8 +2548,7 @@ function setSync(state, msg) {
   const btn = document.getElementById('sync-btn');
   btn.dataset.state = state;
   btn.title = `Cloud sync: ${msg}`;
-  document.getElementById('sync-st').textContent = document.getElementById('r-sync-st').textContent = { off: 'Off', idle: 'On', busy: 'Syncing…', error: 'Error' }[state] || '';
-  document.getElementById('r-more').classList.toggle('dot', state === 'error');
+  document.getElementById('sync-st').textContent = { off: 'Off', idle: 'On', busy: 'Syncing…', error: 'Error' }[state] || '';
   const on = !!sync.token;
   document.getElementById('sync-off').classList.toggle('hidden', on);
   document.getElementById('sync-on').classList.toggle('hidden', !on);
